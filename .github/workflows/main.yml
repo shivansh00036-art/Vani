@@ -1,3 +1,5 @@
+
+        
 name: Build Vani APK
 
 on:
@@ -17,10 +19,11 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Install Android SDK platform
-        run: |
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-37" "platform-tools"
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android platform
+        run: sdkmanager "platforms;android-37" "build-tools;37.0.0" "platform-tools"
 
       - name: Set up Gradle 9.3.1
         uses: gradle/actions/setup-gradle@v4
@@ -35,4 +38,3 @@ jobs:
         with:
           name: vani-debug-apk
           path: app/build/outputs/apk/debug/*.apk
-        
