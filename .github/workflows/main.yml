@@ -23,6 +23,8 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           accept-androidsdklicense: true
+          packages: platform-tools
+      
       - name: Install Android platform
         run: sdkmanager "platforms;android-37" "build-tools;37.0.0" "platform-tools"
 
