@@ -1,0 +1,6 @@
+{
+  "name": "Vani",
+  "description": "Siri जैसा स्मार्ट हिंदी व इंग्लिश वॉयस असिस्टेंट जो एक बार सुनकर आपके फोन के कमांड तुरंत पूरा करता है।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
